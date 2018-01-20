@@ -1,5 +1,6 @@
 # How to start the elasticsearch 
 cd c:\kibana\elasticsearch-6.1.1\bin
+
 elasticsearch.bat
 # How to Access the elasticsearch & Populating the mappings and test data
 
@@ -35,6 +36,7 @@ curl -H Content-Type:application/x-ndjson -XPUT localhost:9200/_bulk --data-bina
 
 # How to start the kibana
 cd U:\kibana\kibana-6.1.2-windows-x86_64\bin
+
 kibana.bat
 # How to access the kibana & create the index 
 
