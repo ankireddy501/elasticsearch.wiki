@@ -1,3 +1,6 @@
+# How to start the elasticsearch 
+cd c:\kibana\elasticsearch-6.1.1\bin
+elasticsearch.bat
 # How to Access the elasticsearch & Populating the mappings and test data
 
 http://localhost:9200
@@ -30,6 +33,9 @@ curl -H Content-Type:application/json -XPUT localhost:9200/logstash-2015.05.18 -
 
 curl -H Content-Type:application/x-ndjson -XPUT localhost:9200/_bulk --data-binary @logs.jsonl
 
+# How to start the kibana
+cd U:\kibana\kibana-6.1.2-windows-x86_64\bin
+kibana.bat
 # How to access the kibana & create the index 
 
 
