@@ -44,5 +44,7 @@ kibana.bat
 
 http://localhost:5601/
 
+![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/kibana_landing.png)
 
+![Settings and Index Patterns](https://github.com/ankireddy501/elasticsearch/blob/master/Settings.png)
 
