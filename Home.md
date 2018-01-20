@@ -48,3 +48,12 @@ http://localhost:5601/
 
 ![Settings and Index Patterns](https://github.com/ankireddy501/elasticsearch/blob/master/Settings.png)
 
+![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Create Index Pattern.png)
+
+![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/configure time filter filed.png)
+
+![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Create Visualization.png)
+
+![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Coordinate Map.png)
+
+![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Coordinate Map Result.png)
