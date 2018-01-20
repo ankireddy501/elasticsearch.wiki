@@ -50,10 +50,10 @@ http://localhost:5601/
 
 ![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Create Index Pattern.png)
 
-![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/configure time filter filed.png)
+![configure time filter filed](https://github.com/ankireddy501/elasticsearch/blob/master/configure time filter filed.png)
 
-![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Create Visualization.png)
+![create visualization](https://github.com/ankireddy501/elasticsearch/blob/master/Create Visualization.png)
 
-![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Coordinate Map.png)
+![Coordinator Map](https://github.com/ankireddy501/elasticsearch/blob/master/Coordinate Map.png)
 
-![kibana landing page](https://github.com/ankireddy501/elasticsearch/blob/master/Coordinate Map Result.png)
+![Coordinator Map Result](https://github.com/ankireddy501/elasticsearch/blob/master/Coordinate Map Result.png)
