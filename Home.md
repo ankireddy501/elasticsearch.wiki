@@ -1,0 +1,35 @@
+# How to Access the elasticsearch & Populating the mappings and test data
+
+http://localhost:9200
+
+**How to find the total number of indices**
+
+http://localhost:9200/_cat/indices
+
+**Navigate to account data folder** 
+
+cd c:\kibana\data\accounts
+
+curl -H Content-Type:application/x-ndjson -XPUT localhost:9200/bank/account/_bulk --data-binary @accounts.json
+
+**Navigate to the logs data folder** 
+
+cd c:\kibana\data\logs.jsonl
+
+**Creating the index and adding the mappings to index called logstash-2015.05.20**
+
+curl -H Content-Type:application/json -XPUT localhost:9200/logstash-2015.05.20 --data-binary @mappings.txt
+
+**Creating the index and adding the mappings to index called logstash-2015.05.19**
+
+curl -H Content-Type:application/json -XPUT localhost:9200/logstash-2015.05.19 --data-binary @mappings.txt
+
+**Creating the index and adding the mappings to index called logstash-2015.05.18**
+
+curl -H Content-Type:application/json -XPUT localhost:9200/logstash-2015.05.18 --data-binary @mappings.txt
+
+curl -H Content-Type:application/x-ndjson -XPUT localhost:9200/_bulk --data-binary @logs.jsonl
+
+# How to access the kibana & create the index 
+
+
