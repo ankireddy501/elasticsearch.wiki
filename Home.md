@@ -42,4 +42,7 @@ cd U:\kibana\kibana-6.1.2-windows-x86_64\bin
 kibana.bat
 # How to access the kibana & create the index 
 
+http://localhost:5601/
+
+
 
