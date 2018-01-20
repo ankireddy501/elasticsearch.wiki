@@ -32,6 +32,8 @@ curl -H Content-Type:application/json -XPUT localhost:9200/logstash-2015.05.19 -
 
 curl -H Content-Type:application/json -XPUT localhost:9200/logstash-2015.05.18 --data-binary @mappings.txt
 
+**Populating the logs data **
+
 curl -H Content-Type:application/x-ndjson -XPUT localhost:9200/_bulk --data-binary @logs.jsonl
 
 # How to start the kibana
